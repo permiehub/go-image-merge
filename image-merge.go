@@ -129,6 +129,8 @@ func (m *MergeImage) ReadImageFile(path string) (image.Image, error) {
 		img, err = jpeg.Decode(imgFile)
 	} else if ext == "webp" {
 		img, err = webp.Decode(imgFile)
+	} else if ext == "tif" || ext == "tiff" {
+		img, err = webp.Decode(imgFile)
 	} else {
 		img, err = png.Decode(imgFile)
 	}
