@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"golang.org/x/image/tiff"
+	"github.com/chai2010/tiff"
 	"golang.org/x/image/webp"
 )
 
